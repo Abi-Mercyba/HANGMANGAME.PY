@@ -1,5 +1,5 @@
 import random
-words = ["king", "queen", "ruke", "bishop", "knight", "pawn"]
+words = ["lion", "cat", "dog", "panda", "bear", "pawn"]
 word = random.choice(words)
 guessed_word = ["_"] * len(word)
 chances = 6
